@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MERN Backend
 
 A backend application built using the MERN stack technologies, providing RESTful APIs, server-side logic, middleware, and database connectivity.
@@ -217,3 +218,6 @@ Before deploying:
 ## 📄 License
 
 This project is available for learning and development purposes. Add a specific license file if you intend to distribute it under a formal open-source license.
+=======
+# WebDevelopment-2
+>>>>>>> 753cb6aaa18fd066c19077a033f6f8dfcd48a412
